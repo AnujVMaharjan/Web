@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hunter Portfolio</title>
+  <link rel="icon" type="image/png" href="li.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+   <div class="hunter-os-window">
+       <!-- Home Button is outside the main views so it's always present -->
+       <button id="home-button">
+         <img src="home.png" alt="Go Back To Homescreen">
+       </button>
+       
+       <!-- The hint box for the home button -->
+       <div id="home-hint-box">
+         <p>Hover over a character to find their role.</p>
+       </div>
+      
+     <!-- The bar scene is active by default -->
+     <div id="bar-scene-view" class="active">
+       <div class="bar-background">
+         <!-- Character Triggers -->
+         <a href="#" id="bartender-trigger" aria-label="Interact with bartender"></a>
+         <a href="AA_resume.pdf" id="resume-trigger" target="_blank" aria-label="View Resume"></a>
+         <a href="#" id="gunner-trigger" aria-label="Interact with gunner"></a>
+         <a href="book.html" id="alone-trigger" target="_blank" aria-label="Interact with Alone guy"></a>
+    
+         <!-- Dialogue Prompts -->
+         <img src="info1.png" alt="Dialogue Box" class="bartender-prompt-image">
+         <img src="girl_dialogue.png" alt="Resume Dialogue" class="resume-prompt-image">
+         <img src="info1.png" alt="Dialogue Box" class="gunner-prompt-image">
+         <img src="alone_d.png" alt="Dialogue Box" class="alone-prompt-image">
+    
+         <!-- Lighting Effects -->
+         <div id="all-spotlights">
+            <div class="spotlight" id="bartender-spotlight"></div>
+            <div class="spotlight" id="girl-spotlight"></div>
+            <div class="spotlight" id="gunner-spotlight"></div>
+            <div class="spotlight" id="alone-spotlight"></div>
+         </div>
+         <div class="vignette-overlay"></div>
+       </div>
+     </div>
+    
+     <!-- This view is hidden by default (no .active class) -->
+     <div id="portfolio-view"> 
+       <div class="info-column">
+         <!-- The main nav is active by default within this view -->
+         <nav id="main-nav" class="active">
+           <h1>Mission Log</h1>
+           <ul>
+             <!-- data-target attributes link to the detail sections -->
+             <li data-target="profile-detail"><a href="#">Profile</a></li>
+             <li data-target="projects-detail"><a href="#">Projects</a></li>
+             <li data-target="skills-detail"><a href="#">Skills</a></li>
+             <li data-target="contact-detail"><a href="#">Contact</a></li>
+             <li data-target="experience-detail"><a href="#">Experience</a></li>
+           </ul>
+         </nav>
+         <!-- Detail sections are hidden by default -->
+         <div id="profile-detail" class="detail-section">
+           <a href="#" class="back-to-menu">&larr; Back to Menu</a>
+           <h2>About me</h2>
+           <p>Hi, I'm Anuj — a Computer Science undergraduate with a minor in Cybersecurity.</p>
+         </div>
+         <div id="projects-detail" class="detail-section">
+           <a href="#" class="back-to-menu">&larr; Back to Menu</a>
+           <h2>Projects</h2>
+           <p>Here you can list your projects with more detail.</p>
+         </div>
+         <div id="skills-detail" class="detail-section">
+           <a href="#" class="back-to-menu">&larr; Back to Menu</a>
+           <h2>Skills</h2>
+         </div>
+         <div id="contact-detail" class="detail-section">
+           <a href="#" class="back-to-menu">&larr; Back to Menu</a>
+           <h2>Contact</h2>
+           <p>Your contact info goes here.</p>
+         </div>
+         <div id="experience-detail" class="detail-section">
+           <a href="#" class="back-to-menu">&larr; Back to Menu</a>
+           <h2>Experience</h2>
+           <p>Your work experience goes here.</p>
+         </div>
+       </div>
+       <div class="bartender-column">
+        <img src="p_bartender.png" alt="Bartender" id="bartender-static" class="active">
+        <video src="Bartender_Shakes_Drink_Video.mp4" id="bartender-animated" ></video>
+
+      </div>
+     </div>
+   </div>
+   <script src="script.js"></script>
+</body>
+</html>
+
